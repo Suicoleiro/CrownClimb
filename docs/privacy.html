@@ -10,16 +10,18 @@
 <header><div class="wrap"><h1>Crown <span>Climb</span></h1><p>Privacy policy</p></div></header>
 <main class="wrap">
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
-  <p class="muted">Last updated: 7 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
+  <p class="muted">Last updated: 14 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
 
   <h2>In short</h2>
-  <p>Crown Climb has no account, no advertising, no analytics and no tracking. Everything you enter and every ride you
+  <p>Crown Climb has no account, no advertising and no tracking. To know how much it is used, the app counts its starts
+  and rides without knowing who you are (see &ldquo;Counting how much the app is used&rdquo;). Everything you enter and every ride you
   finish stays on your device, with a few exceptions you choose yourself: when you join an event, your rider name, your flag, your
   photo (if you chose one) and your live ride figures go to the other riders of that event; when you agree to the world list, your best times are shown there;
   when you connect Strava, your rides can be uploaded to your Strava account; when you ask for a friends' link, your
   friends can send you a few words and a short recording; when you sign a summit book, your line is shown to other
   riders. In the Sunday race you can speak to the other riders and show your camera; both are passed on live and
-  not recorded.</p>
+  not recorded. If you agree when the app asks you, the other riders see your rider name, your flag and the climb you
+  ride in the list &ldquo;Online now&rdquo; while the app is open.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
@@ -108,6 +110,30 @@
   <p><b>Where this runs.</b> The event server is the same as for all events (Cloudflare). No other company receives your
   voice or your pictures.</p>
 
+  <h2>Online now</h2>
+  <p>The first time you open the app, it asks whether you want to be shown in the list &ldquo;Online now&rdquo;. If you
+  say yes, the app tells our event server about once a minute while it is open and connected to the internet that you
+  are online: your rider name, your country and canton if you chose them (shown as flags), and the climb you are riding,
+  or that you are in the menu. To tell your app apart from the others, the server uses a code worked out from the app's
+  random key, not the key itself. Everyone who has the app open sees the list &ldquo;Online now&rdquo; with these names,
+  flags and climbs, and how many riders are on each climb.</p>
+  <p>If you say no, or later switch on &ldquo;Ride hidden&rdquo; in that list, the app sends only the climb: you are
+  counted, but your name and flag are not sent and not shown. Riders you blocked in a summit book are not shown to you.
+  The server forgets an entry two and a half minutes after the last message, and at once when you close the app; nothing
+  of it is kept longer or used for anything else.</p>
+
+  <h2>Counting how much the app is used</h2>
+  <p>When the app starts and when you finish a ride, it tells our server (run on Cloudflare Workers) that this copy of
+  the app was used. It sends a random number that the app makes once for itself (not the key of the world list, and not
+  linked to your phone, your Apple or Google account or your name), the kind of device (iPhone, Android, Windows or Mac),
+  the version of the app and, after a ride, the climb and the distance ridden. Nothing else: no name, no times, no power
+  or heart rate, no location.</p>
+  <p>From this we count how many copies are used each day, which climbs are ridden and which versions are still in use.
+  For each random number the server keeps the first and the last day it was seen, the kind of device, the version and
+  the number of rides. The daily counts are deleted after 400 days, and a random number that has not been seen for 400
+  days is deleted with everything that belongs to it. We use these numbers only to look after the app; they are not
+  passed on and not used for advertising. A new installation makes a new random number.</p>
+
   <h2>World list (online leaderboard)</h2>
   <p>After your first finished ride the app asks whether your times may go on the world list. Only if you say yes, the app
   sends your best time on a climb to our server (run on Cloudflare Workers) together with your rider name, your average
@@ -193,7 +219,7 @@
   <h2>Children</h2>
   <p>The app is suitable for all ages. It has no account and no advertising for anyone, including children; the event figures
   above are only passed on between the riders of an event and deleted afterwards, a photo is only shown if the rider chose
-  one, the microphone and the camera of the Sunday race are only used when the rider switches them on, and the world list, the friends' link
+  one, the microphone and the camera of the Sunday race are only used when the rider switches them on, the list &ldquo;Online now&rdquo; shows only the name the rider chose and only if the rider agreed, and the world list, the friends' link
   and the summit book are only used by those who choose them.</p>
 
   <h2>Changes and contact</h2>
