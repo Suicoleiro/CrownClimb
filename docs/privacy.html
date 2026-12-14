@@ -20,9 +20,9 @@
   when you connect Strava, your rides can be uploaded to your Strava account; when you ask for a friends' link, your
   friends can send you a few words and a short recording; when you sign a summit book, your line is shown to other
   riders. In the Sunday race you can speak to the other riders and show your camera; both are passed on live and
-  not recorded. If you agree when the app asks you, the other riders see your rider name, your flag and the climb you
-  ride in the list &ldquo;Online now&rdquo; while the app is open, and riders on the same climb at the same time see
-  you on the road.</p>
+  not recorded. If you agree when the app asks you, the other riders see your rider name, your flag, the climb you
+  ride and where you are on it on the page &ldquo;Online&rdquo; while the app is open, and riders on the same climb at
+  the same time see you on the road.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
@@ -85,6 +85,11 @@
   list. Everyone who opens the Sunday Crown page in the app sees the start list: start number, name and flag. The start list and the results of the Sunday race are also shown on 314oneer.ch. If you
   give up your seat, your entry is deleted at once. A guest code, if you were given one, is checked by the server and
   then used up.</p>
+  <p><b>Voting for the climb.</b> When you vote for the climb of a coming Sunday race, the app sends its random id and
+  the climb you chose to the event server. The server keeps your vote with that id, so that you can change it or take
+  it back, until the vote closes when that race's sign-up opens. Everyone who opens the vote sees how many votes each
+  climb has, not who voted for which. When the vote closes, the votes are deleted and only the winning climb is
+  kept.</p>
   <p><b>The race.</b> At the start line and during the race the same applies as in every event (see &ldquo;Events: riding
   together&rdquo;): your position, speed, power, cadence and heart rate are passed on to the riders of the race while it
   runs, and your photo if you allowed that. After the race the server keeps the result list (start number, name, flag,
@@ -113,13 +118,16 @@
 
   <h2>Online now</h2>
   <p>The first time you open the app, it asks whether you want to be shown in the list &ldquo;Online now&rdquo;. If you
-  say yes, the app tells our event server about once a minute while it is open and connected to the internet that you
-  are online: your rider name, your country and canton if you chose them (shown as flags), and the climb you are riding,
-  or that you are in the menu. To tell your app apart from the others, the server uses a code worked out from the app's
-  random key, not the key itself. Everyone who has the app open sees the list &ldquo;Online now&rdquo; with these names,
-  flags and climbs, and how many riders are on each climb.</p>
-  <p>If you say no, or later switch on &ldquo;Ride hidden&rdquo; in that list, the app sends only the climb: you are
-  counted, but your name and flag are not sent and not shown. Riders you blocked in a summit book are not shown to you.
+  say yes, the app tells our event server while it is open and connected to the internet that you are online: about
+  once a minute in the menu, every 15 seconds while you ride a climb, and every 10 seconds while you look at the page
+  &ldquo;Online&rdquo;. It sends your rider name, your country and canton if you chose them (shown as flags), and the
+  climb you are riding, or that you are in the menu. On a climb it also sends where you are on it: how far you have
+  ridden of its length, whether you are at the start, riding or finished, and whether the ride is part of an event or the
+  Sunday race. To tell your app apart from the others, the server uses a code worked out from the app's random key, not
+  the key itself. Everyone who has the app open sees on the page &ldquo;Online&rdquo; these names, flags, climbs and
+  places, how long each rider has been on the climb or in the menu, and how many riders are on each climb.</p>
+  <p>If you say no, or later switch on &ldquo;Ride hidden&rdquo; on that page, the app sends only the climb: you are
+  counted, but your name, your flag and your place on the climb are not sent and not shown. Riders you blocked in a summit book are not shown to you.
   The server forgets an entry two and a half minutes after the last message, and at once when you close the app; nothing
   of it is kept longer or used for anything else.</p>
   <p><b>Meeting on the road.</b> If you are shown in &ldquo;Online now&rdquo; and ride a climb (not in an event or the
