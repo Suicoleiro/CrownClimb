@@ -46,13 +46,19 @@
     <li>your photo, if you chose one and left &ldquo;Show my photo to event riders&rdquo; switched on: a small copy of it
     (128 by 128 pixels),</li>
     <li>during the ride, four times a second: your distance on the climb, speed, power, cadence and heart rate, and your
-    finish time.</li>
+    finish time,</li>
+    <li>your class A to D, if you entered your FTP and weight: the app works it out on your device from your FTP per
+    kilogram and sends only the letter, never the FTP or the weight. In a team relay the other riders see it beside your
+    name.</li>
   </ul>
+  <p><b>Team relay.</b> In a team relay the event also keeps the team and leg you chose and the time of each handover,
+  so that the riders see the teams, the legs and the team times. They are deleted together with the event.</p>
   <p>When you create an event, you choose whether it is <em>listed</em> or <em>private</em>. A listed event appears in the
   event list of all Crown Climb users until it starts, with its climb, start time, the host's rider name and the number of
   riders waiting. A private event can only be found with its code.</p>
   <p>The server passes these figures on to the other riders of the same event only; it does not store your ride figures.
-  The event itself (code, climb, rider names and finish times) is deleted automatically 24 hours after it was created.
+  The event itself (code, climb, rider names and finish times) is deleted automatically 24 hours after it was created or,
+  for an event with a fixed start time, 6 hours after the start.
   We do not use these data for anything else and do not pass them on. As with any internet connection, Cloudflare
   processes your device's IP address to deliver the data; see the
   <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>. If you never use events, nothing is sent.</p>
@@ -172,6 +178,25 @@
   using Crown Climb can see the list. Your app is identified only by a random key that never leaves your device in readable
   form; the list contains no account, e-mail or device information. You can switch it off at any time on the TOP LIST page
   and remove your time from a climb there.</p>
+
+  <h2>Clubs</h2>
+  <p>Under More, Clubs you can found a club or join one with its code. Nothing happens until you do. When you found a
+  club, you choose its name, a badge of two to four letters and a colour; these are public. When you found or join a
+  club, the app sends the same random key as for the world list (the server keeps only a hash of it) and your rider name.
+  The server then keeps, for as long as you are in the club: that you are a member and since when, your rider name, and
+  your best time on each climb, for each of the last three calendar months and for all time. Only times of rides that
+  you put on the world list count, and only from the day you joined.</p>
+  <p><b>Who sees what.</b> Each club has a public web page (the invite link): the club's name, badge and code, its
+  members' rider names with the date they joined, and on each climb the names and times of its three fastest members
+  this month. The club rankings in the app show the same names and times. In events and in the Sunday Crown, your club's
+  badge is shown next to your name.</p>
+  <p><b>Leaving.</b> When you leave a club, your membership and your times for that club are deleted at once; a club
+  whose last member leaves is deleted with it. To keep clubs from being swapped all the time, the server counts how
+  often an app founds, joins or leaves a club on one day (at most eight times), together with the hash of the key; the
+  count is replaced the next day.</p>
+  <p><b>Reports and the organiser.</b> You can report a club whose name is not acceptable; the server notes the hash of
+  your key with the club so that one app counts once. We can rename or remove any club. When we remove a club, its
+  members are in no club any more and their times for it are deleted.</p>
 
   <h2>Crowns</h2>
   <p>Only if your times go on the world list: with each ride that goes on the list the app also sends your threshold
