@@ -10,7 +10,7 @@
 <header><div class="wrap"><h1>Crown <span>Climb</span></h1><p>Privacy policy</p></div></header>
 <main class="wrap">
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
-  <p class="muted">Last updated: 16 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
+  <p class="muted">Last updated: 18 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
 
   <h2>In short</h2>
   <p>Crown Climb has no account, no advertising and no tracking. To know how much it is used, the app counts its starts
@@ -23,7 +23,8 @@
   not recorded. If you agree when the app asks you, the other riders see your rider name, your flag, the climb you
   ride and where you are on it on the page &ldquo;Online&rdquo; while the app is open, and riders on the same climb at
   the same time see you on the road. If you follow our newsletter or our WhatsApp or Telegram channel, you sign up
-  there, not in the app.</p>
+  there, not in the app. If something goes wrong in the app, it can send us an error report without your name, but
+  only if you allow it.</p>
 
   <h2>What is stored on your device</h2>
   <ul>
@@ -105,6 +106,14 @@
   time or the place where the PostAuto caught you) until the next race is over, and the name and flag of the winner,
   with the random id of their app so that a seat can be held for them, until someone else wins. The start list and
   everything else about the race is deleted six hours after the start.</p>
+  <p><b>The season.</b> From January 2027 the Sunday races count towards a season of three months (January to March,
+April to June, July to September, October to December). After each race the event server adds points for every rider
+who started without a guest seat: 10 for reaching the summit, more for the first five places, 5 for a rider the PostAuto
+caught. For the season it keeps, with the app's random id: your rider name, your country and canton if you gave them,
+your points, the number of races you rode, your wins and your best place. Nothing else. The season table (place, name,
+flag, points, races, wins) is shown to everyone in the app and on 314oneer.ch, and the season's winner is shown with
+the season crown in the start lists of the following season. When a season is over, its final table (without the app
+ids) is kept for one year and then deleted. To be taken out of a season table at once, write to us (see &ldquo;Changes and contact&rdquo;).</p>
   <p><b>Watching the race on the web.</b> The Sunday race can be followed on a public web page, without the app and
   without signing in. It shows what the start list already shows (start number, name, flag) and also your class, and
   while the race runs, how far you have ridden, your gap to the leader, your speed, whether you have finished or the
@@ -174,6 +183,22 @@
   the number of rides. The daily counts are deleted after 400 days, and a random number that has not been seen for 400
   days is deleted with everything that belongs to it. We use these numbers only to look after the app; they are not
   passed on and not used for advertising. A new installation makes a new random number.</p>
+
+  <h2>Error reports</h2>
+  <p>The app sends an error report only if you allowed it. It asks once, on the start screen, the first time something
+  went wrong: an error inside the app, or the app ended unexpectedly the time before. You can switch the reports on or
+  off at any time under More, &ldquo;Error reports&rdquo;. If you never answer or say no, nothing is sent.</p>
+  <p>A report holds the version of the app, the kind of device (iPhone, Android, Windows or Mac), the device model, the
+  first line of the error and the last lines (at most 40) of the app's technical log: what the app was loading or doing
+  just before. Before a report leaves your device, the app takes out your rider name, e-mail addresses, ids, the names
+  of folders on your device and coordinates, and it leaves out every log line of the parts that deal with other riders
+  (events, the Sunday Crown, the open road, clubs, friends, summit books). A report carries no name, no key or random
+  number of your app, nothing about your rides, your power or your heart rate, and no location.</p>
+  <p>Our event server (run on Cloudflare Workers) does not keep the single reports. For each version of the app, kind of
+  device and error it keeps a count, the first and the last day the error came, the device models it came from and the
+  log lines of the latest report. We use this only to find and fix errors in the app; it is not passed on and not used
+  for advertising. An error that has not come for 120 days is deleted, and we delete errors earlier once they are fixed.
+  Because a report cannot be linked to you, we cannot look up or delete &ldquo;your&rdquo; reports afterwards.</p>
 
   <h2>World list (online leaderboard)</h2>
   <p>After your first finished ride the app asks whether your times may go on the world list. Only if you say yes, the app
@@ -297,7 +322,7 @@
   <h2>Children</h2>
   <p>The app is suitable for all ages. It has no account and no advertising for anyone, including children; the event figures
   above are only passed on between the riders of an event and deleted afterwards, a photo is only shown if the rider chose
-  one, the microphone and the camera of the Sunday race are only used when the rider switches them on, the list &ldquo;Online now&rdquo; shows only the name the rider chose and only if the rider agreed, and the world list, the friends' link
+  one, the microphone and the camera of the Sunday race are only used when the rider switches them on, the list &ldquo;Online now&rdquo; shows only the name the rider chose and only if the rider agreed, error reports are only sent if the rider allowed them, and the world list, the friends' link
   and the summit book are only used by those who choose them.</p>
 
   <h2>Changes and contact</h2>
