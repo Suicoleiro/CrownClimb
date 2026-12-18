@@ -47,7 +47,8 @@
     <li>your photo, if you chose one and left &ldquo;Show my photo to event riders&rdquo; switched on: a small copy of it
     (128 by 128 pixels),</li>
     <li>during the ride, four times a second: your distance on the climb, speed, power, cadence and heart rate, and your
-    finish time,</li>
+    finish time; from app version 2.1.6 also your power per kilogram of body weight (W/kg), worked out on your device.
+    Your weight itself is not sent, but the riders of the same event could work it out from your power and your W/kg,</li>
     <li>your class A to D, if you entered your FTP and weight: the app works it out on your device from your FTP per
     kilogram and sends only the letter, never the FTP or the weight. In a team relay the other riders see it beside your
     name.</li>
@@ -116,9 +117,11 @@ the season crown in the start lists of the following season. When a season is ov
 ids) is kept for one year and then deleted. To be taken out of a season table at once, write to us (see &ldquo;Changes and contact&rdquo;).</p>
   <p><b>Watching the race on the web.</b> The Sunday race can be followed on a public web page, without the app and
   without signing in. It shows what the start list already shows (start number, name, flag) and also your class, and
-  while the race runs, how far you have ridden, your gap to the leader, your speed, whether you have finished or the
-  PostAuto has caught you, and whether you are speaking on the team radio. It does not show your power, cadence, heart
-  rate, photo, camera or voice, and it does not show the random id of your app. After the race the page shows the result
+  while the race runs, how far you have ridden, your gap to the leader, your speed, your power, whether you have finished
+  or the PostAuto has caught you, and whether you are speaking on the team radio. Your power is shown as watts per
+  kilogram (W/kg) if your app sends it (version 2.1.6 and later), otherwise in watts, as an average over a few seconds
+  and only while you ride. The page does not show your weight, cadence, heart rate, photo, camera or voice, and it does
+  not show the random id of your app. After the race the page shows the result
   list for as long as the server keeps it (see above).</p>
   <p><b>Cheers from the web.</b> Visitors of that page can tap a rider and send a short shout from a fixed list
   (&ldquo;Hopp&rdquo;, &ldquo;Allez&rdquo;, &hellip;). The shout is passed on during the race to the apps of the riders
@@ -129,9 +132,9 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   <p><b>The live picture.</b> A Sunday race can also be shown as a moving picture: a copy of the app that nobody rides
   films the race on the real climb and sends the picture as a live stream to YouTube (channel 3.14ONEER), where it may
   stay as a recording. The picture is made from what the public web page shows anyway: your start number, name, flag,
-  class and club tag, where you are on the climb and how fast, your place and gaps, whether you have finished or the
-  PostAuto has caught you. Every rider is drawn as one of the app's two figures (the one chosen in the app) in the same
-  kit. It does not show or play your photo, your camera picture, your voice on the team radio, your power, cadence or
+  class and club tag, where you are on the climb and how fast, your power (W/kg, or watts with apps before 2.1.6), your
+  place and gaps, whether you have finished or the PostAuto has caught you. Every rider is drawn as one of the app's two figures (the one chosen in the app) in the same
+  kit. It does not show or play your photo, your camera picture, your voice on the team radio, your weight, cadence or
   heart rate. A shout sent from the web page can appear in the picture with the rider's first name, without saying who
   sent it.</p>
   <p>On the web page the player is loaded from YouTube only when you start it yourself; from then on YouTube (Google)
