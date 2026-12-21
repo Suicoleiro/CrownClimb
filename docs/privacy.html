@@ -10,7 +10,7 @@
 <header><div class="wrap"><h1>Crown <span>Climb</span></h1><p>Privacy policy</p></div></header>
 <main class="wrap">
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
-  <p class="muted">Last updated: 20 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
+  <p class="muted">Last updated: 21 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
 
   <h2>In short</h2>
   <p>Crown Climb has no account, no advertising and no tracking. To know how much it is used, the app counts its starts
@@ -119,8 +119,9 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   without signing in. It shows what the start list already shows (start number, name, flag) and also your class, and
   while the race runs, how far you have ridden, your gap to the leader, your speed, your power, whether you have finished
   or the PostAuto has caught you, and whether you are speaking on the team radio. Your power is shown as watts per
-  kilogram (W/kg) if your app sends it (version 2.1.6 and later), otherwise in watts, as an average over a few seconds
-  and only while you ride. The page does not show your weight, cadence, heart rate, photo, camera or voice, and it does
+  kilogram (W/kg), as an average over a few seconds and only while you ride; for apps older than 2.1.6, which do not
+  send W/kg, the page shows a dash instead. The page gets either your W/kg or your watts, never both, so your weight
+  cannot be worked out from it. The page does not show your weight, cadence, heart rate, photo, camera or voice, and it does
   not show the random id of your app. After the race the page shows the result
   list for as long as the server keeps it (see above).</p>
   <p><b>Cheers from the web.</b> Visitors of that page can tap a rider and send a short shout from a fixed list
@@ -132,8 +133,8 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   <p><b>The live picture.</b> A Sunday race can also be shown as a moving picture: a copy of the app that nobody rides
   films the race on the real climb and sends the picture as a live stream to YouTube (channel 3.14ONEER), where it may
   stay as a recording. The picture is made from what the public web page shows anyway: your start number, name, flag,
-  class and club tag, where you are on the climb and how fast, your power (W/kg, or watts with apps before 2.1.6), your
-  place and gaps, whether you have finished or the PostAuto has caught you. Every rider is drawn as one of the app's two figures (the one chosen in the app) in the same
+  class and your club's short name (or its badge), where you are on the climb and how fast, your power in W/kg (a dash
+  with apps before 2.1.6), your place and gaps, whether you have finished or the PostAuto has caught you. Every rider is drawn as one of the app's two figures (the one chosen in the app) in the same
   kit. It does not show or play your photo, your camera picture, your voice on the team radio, your weight, cadence or
   heart rate. A shout or a chalk word sent from the web page can appear in the picture with the rider's first name, without saying who
   sent it.</p>
@@ -252,19 +253,21 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
 
   <h2>Clubs</h2>
   <p>Under More, Clubs you can found a club or join one with its code. Nothing happens until you do. When you found a
-  club, you choose its name, a badge of two to four letters and a colour; these are public. When you found or join a
+  club, you choose its name, a short name of 2 to 14 characters (for example "VC Luzern"), a badge of two to five
+  letters or digits and a colour; these are public. Clubs founded before version 2.2.3 get a short name made from their
+  name, which the founder can change. When you found or join a
   club, the app sends the same random key as for the world list (the server keeps only a hash of it) and your rider name.
   The server then keeps, for as long as you are in the club: that you are a member and since when, your rider name, and
   your best time on each climb, for each of the last three calendar months and for all time. Only times of rides that
   you put on the world list count, and only from the day you joined.</p>
   <p>You can also type a club's name under Rider settings. While you type, the app asks the server for clubs whose name
-  holds what you typed (only that text is sent) and shows their names, badges and number of members. Choosing one joins
-  that club; a name no club has yet founds a new club, with a badge made from the name and a colour. The same applies as
+  holds what you typed (only that text is sent) and shows their names, short names, badges and number of members. Choosing one joins
+  that club; a name no club has yet founds a new club, with a short name and a badge made from the name and a colour. The same applies as
   above.</p>
   <p><b>Who sees what.</b> Each club has a public web page (the invite link): the club's name, badge and code, its
   members' rider names with the date they joined, and on each climb the names and times of its three fastest members
-  this month. The club rankings in the app show the same names and times. In events and in the Sunday Crown, your club's
-  badge is shown next to your name.</p>
+  this month. The club rankings in the app show the same names and times. In events and in the Sunday Crown, your club's short name (or, without one, its badge) is shown
+  next to your name, also on the public race page and in the live picture.</p>
   <p><b>Leaving.</b> When you leave a club, your membership and your times for that club are deleted at once; a club
   whose last member leaves is deleted with it. To keep clubs from being swapped all the time, the server counts how
   often an app founds, joins or leaves a club on one day (at most eight times), together with the hash of the key; the
