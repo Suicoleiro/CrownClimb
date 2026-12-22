@@ -10,7 +10,7 @@
 <header><div class="wrap"><h1>Crown <span>Climb</span></h1><p>Privacy policy</p></div></header>
 <main class="wrap">
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
-  <p class="muted">Last updated: 21 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
+  <p class="muted">Last updated: 22 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
 
   <h2>In short</h2>
   <p>Crown Climb has no account, no advertising and no tracking. To know how much it is used, the app counts its starts
@@ -41,7 +41,8 @@
   <ul>
     <li>the rider name you chose in the app (it can be any name or nickname),</li>
     <li>a random number that identifies your app installation, so that you can reconnect after a network break (it is not
-    linked to your phone, your Apple or Google account or any other data),</li>
+    linked to your phone, your Apple or Google account or any other data).
+    The app sends the same kind of code here (see &ldquo;Sunday Crown&rdquo;, &ldquo;Signing up&rdquo;). The server keeps its hash with your entry until the event is deleted,</li>
     <li>the country and, for Switzerland, the canton you chose in the rider settings, if any (the other riders see them
     as flags beside your name),</li>
     <li>your photo, if you chose one and left &ldquo;Show my photo to event riders&rdquo; switched on: a small copy of it
@@ -95,7 +96,9 @@
   also posted with their rider name and time in our channels and in our newsletter (see &ldquo;Newsletter and
   channels&rdquo;); a rider with a guest seat is named there only as &ldquo;Guest&rdquo;. If you
   give up your seat, your entry is deleted at once. A guest code, if you were given one, is checked by the server and
-  then used up.</p>
+  then used up. With the sign-up, the sign-off, the vote and the entry into the race the app also sends a code worked out from the
+  random key of your app (never the key itself), so that nobody else can use your place. The server keeps only a hash
+  of that code with the random id of your app, and deletes it when it has not been used for 400 days.</p>
   <p><b>Voting for the climb.</b> When you vote for the climb of a coming Sunday race, the app sends its random id and
   the climb you chose to the event server. The server keeps your vote with that id, so that you can change it or take
   it back, until the vote closes when that race's sign-up opens. Everyone who opens the vote sees how many votes each
@@ -106,7 +109,12 @@
   runs, and your photo if you allowed that. After the race the server keeps the result list (start number, name, flag,
   time or the place where the PostAuto caught you) until the next race is over, and the name and flag of the winner,
   with the random id of their app so that a seat can be held for them, until someone else wins. The start list and
-  everything else about the race is deleted six hours after the start.</p>
+  everything else about the race is deleted six hours after the start.
+  The server compares each finish with the places your app sent on the way and with the length and height of the
+  climb. If a result looks doubtful, it is marked with the reason, and we decide whether it stands. For this the server
+  sends us a short message with the rider name, the start number, the time and the reason through Telegram (Telegram's
+  privacy policy applies). When a race has a doubtful result, the server keeps its result list with the random ids of
+  the apps until the next race is over, so that we can still correct it.</p>
   <p><b>The season.</b> From January 2027 the Sunday races count towards a season of three months (January to March,
 April to June, July to September, October to December). After each race the event server adds points for every rider
 who started without a guest seat: 10 for reaching the summit, more for the first five places, 5 for a rider the PostAuto
@@ -123,7 +131,10 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   send W/kg, the page shows a dash instead. The page gets either your W/kg or your watts, never both, so your weight
   cannot be worked out from it. The page does not show your weight, cadence, heart rate, photo, camera or voice, and it does
   not show the random id of your app. After the race the page shows the result
-  list for as long as the server keeps it (see above).</p>
+  list for as long as the server keeps it (see above).
+  While the page is open it keeps one connection to our event server. With that connection the server keeps the short
+  code made from your internet address (see &ldquo;Cheers from the web&rdquo;) and the country of your address, until
+  you close the page.</p>
   <p><b>Cheers from the web.</b> Visitors of that page can tap a rider and send a short shout from a fixed list
   (&ldquo;Hopp&rdquo;, &ldquo;Allez&rdquo;, &hellip;). The shout is passed on during the race to the apps of the riders
   of that race and shown there with the rider's name; visitors cannot type their own words, and the shout does not say
@@ -145,11 +156,11 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   often, and stores nothing.</p>
   <p><b>Fan zone on the web page.</b> From an hour before the start until an hour after the race's time limit, the web
   page shows how many people have it open, lets visitors tap one of six reactions (&ldquo;Hopp!&rdquo;,
-  &ldquo;Trychle&rdquo;, &hellip;) and has a chat. To count the visitors, the page tells the server every 30 seconds that
+  &ldquo;Trychle&rdquo;, &hellip;) and has a chat. To count the visitors, the page tells the server every minute that
   it is open, together with a random code that it keeps in your browser (so that several people at one internet
   connection count as several). The server keeps this code with the short code made from your address (as for the
-  cheers) and the country of your address (which Cloudflare reports), only in its working memory and for at most 75
-  seconds. The page shows the number of visitors and the countries with at least two of them; the highest number is
+  cheers) and the country of your address (which Cloudflare reports), only in its working memory and for at most about
+  two minutes. The page shows the number of visitors and the countries with at least two of them; the highest number is
   kept until the race's room is deleted. Reactions are kept for 20 seconds and do not say who sent them.</p>
   <p>In the chat you write under a name of your choice. Your message is shown on the page to all its visitors, with that
   name and the country of your internet address; it is not shown to the riders and not in the live picture. The server
@@ -235,7 +246,8 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   first line of the error and the last lines (at most 40) of the app's technical log: what the app was loading or doing
   just before. Before a report leaves your device, the app takes out your rider name, e-mail addresses, ids, the names
   of folders on your device and coordinates, and it leaves out every log line of the parts that deal with other riders
-  (events, the Sunday Crown, the open road, clubs, friends, summit books). A report carries no name, no key or random
+  (events, the Sunday Crown, the open road, clubs, friends, summit books). If there is no connection, a report waits on
+  your device (at most ten of them) and is sent later. If you switch the reports off, waiting reports are deleted. A report carries no name, no key or random
   number of your app, nothing about your rides, your power or your heart rate, and no location.</p>
   <p>Our event server (run on Cloudflare Workers) does not keep the single reports. For each version of the app, kind of
   device and error it keeps a count, the first and the last day the error came, the device models it came from and the
@@ -243,13 +255,23 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   for advertising. An error that has not come for 120 days is deleted, and we delete errors earlier once they are fixed.
   Because a report cannot be linked to you, we cannot look up or delete &ldquo;your&rdquo; reports afterwards.</p>
 
+  <h2>Protection against misuse</h2>
+  <p>So that nobody can flood our event server, it limits how many new events and how many sign-ups or votes can come from
+  one internet address in an hour. For this it makes a short code from the address and the date, and keeps it only in its
+  working memory for about an hour. The address itself is not stored. The server also counts how many requests it answers
+  each day, without any link to a person.</p>
+
   <h2>World list (online leaderboard)</h2>
   <p>After your first finished ride the app asks whether your times may go on the world list. Only if you say yes, the app
   sends your best time on a climb to our server (run on Cloudflare Workers) together with your rider name, your average
   W/kg, the date and the course of the ride (time and distance, so that others can ride against it as a ghost). Everyone
   using Crown Climb can see the list. Your app is identified only by a random key that never leaves your device in readable
   form; the list contains no account, e-mail or device information. You can switch it off at any time on the TOP LIST page
-  and remove your time from a climb there.</p>
+  and remove your time from a climb there.
+  A time that does not fit the climb is marked for us with the climb, your rider name, the time, W/kg and the reason,
+  and we get the same by a message through Telegram. We then let it stand or take it out. The mark is deleted as soon as
+  we have decided, at the latest after 400 days. If there is no connection after a ride, the app remembers the ride and
+  sends the time later.</p>
 
   <h2>Clubs</h2>
   <p>Under More, Clubs you can found a club or join one with its code. Nothing happens until you do. When you found a
