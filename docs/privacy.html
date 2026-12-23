@@ -10,7 +10,7 @@
 <header><div class="wrap"><h1>Crown <span>Climb</span></h1><p>Privacy policy</p></div></header>
 <main class="wrap">
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
-  <p class="muted">Last updated: 22 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
+  <p class="muted">Last updated: 23 December 2026. Applies to the Crown Climb apps for iPhone and Android.</p>
 
   <h2>In short</h2>
   <p>Crown Climb has no account, no advertising and no tracking. To know how much it is used, the app counts its starts
@@ -49,7 +49,8 @@
     (128 by 128 pixels),</li>
     <li>during the ride, four times a second: your distance on the climb, speed, power, cadence and heart rate, and your
     finish time; from app version 2.1.6 also your power per kilogram of body weight (W/kg), worked out on your device.
-    Your weight itself is not sent, but the riders of the same event could work it out from your power and your W/kg,</li>
+    Your weight itself is not sent, but the riders of the same event could work it out from your power and your W/kg.
+    Since app version 2.2.7 you can choose under Rider settings that only your W/kg or no power at all is sent,</li>
     <li>your class A to D, if you entered your FTP and weight: the app works it out on your device from your FTP per
     kilogram and sends only the letter, never the FTP or the weight. In a team relay the other riders see it beside your
     name.</li>
@@ -220,7 +221,7 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   your name. These notes are deleted after 60 days.</p>
   <p><b>Meeting on the road.</b> If you are shown in &ldquo;Online now&rdquo; and ride a climb (not in an event or the
   Sunday race), the app also joins that climb's open room on our event server. While you ride, it sends twice a second
-  your distance on the climb, speed, power and cadence; the other riders on the same climb at the same time see you on the
+  your distance on the climb, speed, power (no power if you chose so under Rider settings) and cadence; the other riders on the same climb at the same time see you on the
   road with your rider name and flag, and you see them. Your heart rate, your times and your photo are not sent. The server
   passes these figures on at once and keeps nothing: it knows you only while your connection is open. Riders you blocked
   in a summit book are not shown to you. If you switch on &ldquo;Ride hidden&rdquo;, you do not join the open room, so you
@@ -255,6 +256,22 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   for advertising. An error that has not come for 120 days is deleted, and we delete errors earlier once they are fixed.
   Because a report cannot be linked to you, we cannot look up or delete &ldquo;your&rdquo; reports afterwards.</p>
 
+  <h2>How smoothly the app runs</h2>
+  <p>After a ride of at least three minutes the app can tell us how smoothly it ran, only if you allowed it. It asks
+  once, on the start screen after a ride. A yes to the error reports in an earlier version does not count for this. You
+  can switch it on or off at any time under More, &ldquo;Error reports&rdquo;, together with the error reports. If you
+  never answer or say no, nothing is sent.</p>
+  <p>It sends the version of the app, the kind of device (iPhone, Android, Windows or Mac), the device model (on a
+  computer the graphics card and the size of the memory), the climb, whether you rode alone, on the open road, in an
+  event or in the Sunday Crown, whether the 3D or the video scenery was shown, how many pictures a second were drawn,
+  how long the processor and the graphics card worked on a picture, the number of pauses a minute and how
+  many riders were in the picture. It carries no name, no key or random number of your app, no riding time, no power,
+  no heart rate and no location of yours.</p>
+  <p>Our event server (run on Cloudflare Workers) does not keep the single messages, only sums for each version of the
+  app, device model, climb and kind of ride. We use them only to make the app run more smoothly; they are not passed on
+  and not used for advertising. Sums that have not changed for 120 days are deleted. Because they cannot be linked to
+  you, we cannot look up or delete &ldquo;your&rdquo; figures afterwards.</p>
+
   <h2>Protection against misuse</h2>
   <p>So that nobody can flood our event server, it limits how many new events and how many sign-ups or votes can come from
   one internet address in an hour. For this it makes a short code from the address and the date, and keeps it only in its
@@ -264,10 +281,15 @@ ids) is kept for one year and then deleted. To be taken out of a season table at
   <h2>World list (online leaderboard)</h2>
   <p>After your first finished ride the app asks whether your times may go on the world list. Only if you say yes, the app
   sends your best time on a climb to our server (run on Cloudflare Workers) together with your rider name, your average
-  W/kg, the date and the course of the ride (time and distance, so that others can ride against it as a ghost). Everyone
-  using Crown Climb can see the list. Your app is identified only by a random key that never leaves your device in readable
-  form; the list contains no account, e-mail or device information. You can switch it off at any time on the TOP LIST page
-  and remove your time from a climb there.
+  power, your weight, the date and the course of the ride (time and distance, so that others can ride against it as a
+  ghost). The server works out your W/kg and does not keep the weight. Everyone using Crown Climb can see the list with
+  your name, your time, the date and, from app version 2.2.7, your average watts beside your W/kg. <b>From the two
+  together others can work out your weight.</b> Under Rider settings, &ldquo;Others see of my power&rdquo;, you choose
+  what is shown: watts and W/kg, only W/kg, or nothing; the choice also counts for the times that are on the list
+  already. If you were on the list before 2.2.7, the app asks you once, and until you answer only W/kg is shown. Your
+  app is identified only by a random key that never leaves your device in readable form; the list contains no account,
+  e-mail or device information. You can switch it off at any time under Results, World, and remove your time from a climb
+  there.
   A time that does not fit the climb is marked for us with the climb, your rider name, the time, W/kg and the reason,
   and we get the same by a message through Telegram. We then let it stand or take it out. The mark is deleted as soon as
   we have decided, at the latest after 400 days. If there is no connection after a ride, the app remembers the ride and
